@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/manifest.json", "dest": "/api/addon.js" },
+    { "src": "/catalog/.*", "dest": "/api/addon.js" },
+    { "src": "/meta/.*", "dest": "/api/addon.js" },
+    { "src": "/api/auth-start", "dest": "/api/auth-start.js" },
+    { "src": "/api/auth-poll", "dest": "/api/auth-poll.js" }
+  ]
+}
